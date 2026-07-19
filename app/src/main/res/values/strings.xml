@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">SmartNotes</string>
+    <string name="welcome_title">Добро пожаловать в SmartNotes</string>
+    <string name="email_hint">Email</string>
+    <string name="password_hint">Пароль</string>
+    <string name="login_button">Войти</string>
+    <string name="register_link">Нет аккаунта? Зарегистрируйтесь</string>
+    <string name="register_title">Регистрация</string>
+    <string name="name_hint">Имя</string>
+    <string name="delete_button">Удалить</string>
+    <string name="register_button">Зарегистрироваться</string>
+    <string name="login_link">Уже есть аккаунт? Войдите</string>
+    <string name="my_notes_title">Мои заметки</string>
+    <string name="empty_notes">Пока вы не сохранили ни одного шедевра</string>
+    <string name="create_note_title">Создать заметку</string>
+    <string name="note_title_hint">Заголовок</string>
+    <string name="note_content_hint">Содержание</string>
+    <string name="save_button">Сохранить</string>
+    <string name="note_preview_format">%1$s…</string>
+    <string name="error_empty_fields">Пожалуйста, заполните все поля</string>
+    <string name="error_invalid_email">Введите корректный email</string>
+    <string name="error_short_password">Пароль должен содержать минимум 6 символов</string>
+    <string name="loading">Загрузка</string>
+    <string name="delete_confirmation">Вы уверены, что хотите удалить эту заметку?</string>
+    <string name="delete_confirm_button">Удалить</string>
+    <string name="cancel_button">Отмена</string>
+    <string name="logout_confirmation">Вы уверены, что хотите выйти?</string>
+    <string name="logout_button">Выйти</string>
+</resources>
