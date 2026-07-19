@@ -32,7 +32,7 @@ util/ — Вспомогательные утилиты, включая клас
 
 Установка и запуск
 
-- Склонируйте репозиторий с проектом:Bashgit clone https://github.com/Kamikadze689/SmartNotes.git
+- Склонируйте репозиторий с проектом: git clone https://github.com/your-name/SmartNotes.git
 - Зарегистрируйте проект в консоли Firebase.
 - Подключите модули Authentication (с авторизацией по Email/Password) и Cloud Firestore.
 - Скачайте файл конфигурации google-services.json и поместите его в директорию app/ вашего проекта.
